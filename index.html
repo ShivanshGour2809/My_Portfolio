@@ -3,141 +3,348 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shivansh Gour — Aspiring Java &amp; Backend Developer Intern</title>
-  <meta name="description" content="Portfolio of Shivansh Gour, B.Tech CSE student at Indore Institute of Science and Technology, Indore. Java (Basics), C Programming, SQL, HTML, CSS." />
+  <title>Shivansh Gour | Software Engineer &amp; Founder, Community Hero</title>
+  <meta name="description" content="Portfolio of Shivansh Gour, B.Tech CSE student at IIST Indore and Founder of Community Hero. Python FastAPI, React Native/Expo, SQL, C, Java (Basics), and Gemini AI integrations." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="container nav-inner">
-      <a class="brand" href="#top">&lt;Shivansh<span>.dev</span>/&gt;</a>
-      <nav class="nav-links">
-        <a href="#skills">Skills</a>
+      <a class="brand" href="#top">shivansh<span>.gour</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#featured">Community Hero</a>
         <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
+        <a href="#skills">Stack</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
-        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle theme">Light</button>
+        <a class="nav-resume" href="./Shivansh_Gour_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">Light</button>
       </nav>
     </div>
   </header>
 
   <main id="top" class="container">
+    <!-- HERO -->
     <section class="hero">
-      <div class="badge">Open to Internships · Java &amp; Backend Developer Intern</div>
-      <h1>Hi, I'm <span class="accent">Shivansh Gour</span>.</h1>
-      <p class="subtitle">
-        3rd-Year B.Tech Computer Science Engineering student at
-        <strong>Indore Institute of Science and Technology, Indore</strong> (Expected 2028 · CGPA: 7.92).
-        Building foundational software skills in <strong>Java (Basics), C Programming, SQL, HTML, and CSS</strong>.
-      </p>
-      <div class="hero-actions">
-        <a class="btn primary" href="./Shivansh_Gour_Resume.pdf" target="_blank" rel="noopener">View Resume (PDF)</a>
-        <a class="btn secondary" href="https://github.com/ShivanshGour2809" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn secondary" href="https://www.linkedin.com/in/shivansh-gour-18a016328/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn secondary" href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshgour1999@gmail.com&su=Internship%20Opportunity%20%E2%80%94%20Shivansh%20Gour" target="_blank" rel="noopener">Email Me (Gmail)</a>
+      <div class="hero-layout">
+        <div class="hero-main">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span>B.Tech CSE (3rd Year, IIST Indore)</span>
+            <span class="sep">|</span>
+            <span>Founder, Community Hero</span>
+          </div>
+          <h1>Building backend systems and civic software that hold up in practice.</h1>
+          <p class="subtitle">
+            I am <strong>Shivansh Gour</strong>, a 3rd-year Computer Science student in Indore (CGPA 7.92, graduating 2028).
+            I built <strong>Community Hero</strong> using FastAPI, React Native (Expo), Firebase, Gemini Flash, and Scikit-Learn,
+            and I am looking for Backend or Software Engineering internships.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="./Shivansh_Gour_Resume.pdf" target="_blank" rel="noopener">View 1-Page Resume</a>
+            <a class="btn secondary" href="https://github.com/ShivanshGour2809/Community-hero" target="_blank" rel="noopener">Community Hero Repo</a>
+            <a class="btn secondary" href="https://github.com/ShivanshGour2809" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn secondary" href="https://www.linkedin.com/in/shivansh-gour-18a016328/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn secondary" href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshgour1999@gmail.com&su=Internship%20Inquiry%20-%20Shivansh%20Gour" target="_blank" rel="noopener">Email (Gmail)</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Founder profile card">
+          <div class="profile-card">
+            <div class="avatar-wrap">
+              <img id="profile-photo" src="./images/profile.jpg" alt="Shivansh Gour" />
+              <div id="avatar-fallback" class="avatar-fallback" aria-hidden="true">SG</div>
+            </div>
+            <div class="profile-meta">
+              <div class="profile-name">Shivansh Gour</div>
+              <div class="profile-role">Founder, Community Hero</div>
+              <div class="profile-loc">Indore, Madhya Pradesh</div>
+            </div>
+            <div class="profile-facts">
+              <div><span>CGPA</span><strong>7.92 / 10</strong></div>
+              <div><span>Degree</span><strong>B.Tech CSE '28</strong></div>
+              <div><span>Certs</span><strong>7 Verified</strong></div>
+            </div>
+          </div>
+        </aside>
       </div>
-      <div class="quick-stats">
-        <div class="stat-card">
-          <span class="stat-value">7.92</span>
-          <span class="stat-label">Current CGPA</span>
+
+      <div class="metrics-bar">
+        <div class="metric-item">
+          <span class="metric-num">30+</span>
+          <span class="metric-desc">FastAPI endpoints in Community Hero backend</span>
         </div>
-        <div class="stat-card">
-          <span class="stat-value">2028</span>
-          <span class="stat-label">Expected Graduation</span>
+        <div class="metric-item">
+          <span class="metric-num">5</span>
+          <span class="metric-desc">Languages in i18next (EN, HI, Hinglish, MR, GU)</span>
         </div>
-        <div class="stat-card">
-          <span class="stat-value">7</span>
-          <span class="stat-label">Verified Certifications</span>
+        <div class="metric-item">
+          <span class="metric-num">86%</span>
+          <span class="metric-desc">NPTEL Elite Silver in Programming in Java</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-num">7</span>
+          <span class="metric-desc">Verified certs across NPTEL, IBM, Cisco</span>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section">
+    <!-- FEATURED CASE STUDY -->
+    <section id="featured" class="section">
       <div class="section-head">
-        <h2>Technical Skills</h2>
-        <p>Verified foundational programming, database, and web skills.</p>
+        <div>
+          <span class="kicker">FLAGSHIP PROJECT · FOUNDER</span>
+          <h2>Community Hero: Hyperlocal Civic Issue Platform</h2>
+        </div>
+        <a class="repo-pill" href="https://github.com/ShivanshGour2809/Community-hero" target="_blank" rel="noopener">
+          github.com/ShivanshGour2809/Community-hero
+        </a>
+      </div>
+
+      <div class="case-study">
+        <div class="tab-bar" role="tablist" aria-label="Community Hero architecture tabs">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="overview">System Overview</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="backend">Backend &amp; AI Pipeline</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="endpoints">API Surface</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-overview">
+          <div class="panel-grid">
+            <div>
+              <h3>Why I Built It</h3>
+              <p>
+                Local civic complaints (potholes, streetlights, water, drainage) often get duplicated or lost without
+                verification. Community Hero connects Citizens, Municipal Authorities, and Field Engineers around one
+                traceable ticket lifecycle.
+              </p>
+              <ul class="detail-list">
+                <li><strong>Role-Based Workflows:</strong> Separate views for citizen submission, authority triage, and worker before/after repair proof.</li>
+                <li><strong>Cross-Platform Client:</strong> Built with Expo, React Native, TypeScript, Expo Router, and Leaflet city maps.</li>
+                <li><strong>Accountability Tools:</strong> Automated SLA deadline scanning and manual RTI Act 2005 draft generation for overdue tickets.</li>
+              </ul>
+            </div>
+            <div class="arch-box">
+              <div class="arch-title">Verified Stack</div>
+              <div class="stack-kv"><span>Mobile &amp; Web</span><strong>React Native, Expo, TypeScript</strong></div>
+              <div class="stack-kv"><span>API Server</span><strong>Python FastAPI, Pydantic, Uvicorn</strong></div>
+              <div class="stack-kv"><span>AI Triage</span><strong>Google Gemini Flash (Multimodal)</strong></div>
+              <div class="stack-kv"><span>Deduplication</span><strong>Scikit-Learn TF-IDF + Haversine GPS</strong></div>
+              <div class="stack-kv"><span>Persistence</span><strong>Firebase Auth, Firestore, SQLite Mirror</strong></div>
+              <div class="stack-kv"><span>Localization</span><strong>i18next (EN, HI, Hinglish, MR, GU)</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-backend">
+          <div class="panel-grid">
+            <div>
+              <h3>Modular Python Services (`backend/services/`)</h3>
+              <ul class="detail-list">
+                <li><code>gemini_service.py</code>: Multimodal photo and text triage plus before/after repair verification (advisory to human authorities).</li>
+                <li><code>duplicate_detector.py</code>: Combines Scikit-Learn TF-IDF cosine similarity with Haversine GPS radius matching to cluster duplicate reports under a Master Ticket.</li>
+                <li><code>sla_rti_service.py</code>: Scans overdue municipal tickets and prepares structured manual RTI escalation drafts.</li>
+                <li><code>local_db.py</code> &amp; <code>firebase_service.py</code>: Dual-mode persistence supporting Cloud Firestore and local SQLite testing, verified via <code>backend/tests/test_api.py</code>.</li>
+              </ul>
+            </div>
+            <div class="arch-box">
+              <div class="arch-title">Security &amp; Integrations</div>
+              <div class="stack-kv"><span>Auth &amp; Rules</span><strong>Firestore RBAC &amp; Storage Rules</strong></div>
+              <div class="stack-kv"><span>Messaging</span><strong>Meta WhatsApp Webhook Architecture</strong></div>
+              <div class="stack-kv"><span>Deployment</span><strong>vercel.json Dual-Service Config</strong></div>
+              <div class="stack-kv"><span>Testing</span><strong>Automated API Suite (test_api.py)</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-endpoints">
+          <div class="endpoint-head">
+            <p>Sample REST endpoints implemented in <code>backend/app.py</code>:</p>
+            <input id="endpoint-filter" class="filter-input" type="search" placeholder="Filter routes (e.g. ai, rti, auth, repair)..." aria-label="Filter API endpoints" />
+          </div>
+          <div id="endpoint-list" class="endpoint-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <div>
+          <span class="kicker">REPOSITORIES &amp; ACADEMIC WORK</span>
+          <h2>Projects</h2>
+        </div>
       </div>
       <div class="grid-3">
         <article class="card">
-          <h3>Programming</h3>
-          <p>Foundational programming concepts, syntax, control flow, and structured problem solving.</p>
-          <div class="tags"><span>Java (Basics)</span><span>C Programming</span></div>
+          <div class="card-top">
+            <span class="mono-tag">Founder · Full Stack + AI</span>
+            <a href="https://github.com/ShivanshGour2809/Community-hero" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <h3>Community Hero</h3>
+          <p>Hyperlocal civic complaint platform with FastAPI backend, Gemini Flash triage, Scikit-Learn duplicate clustering, and Expo/TypeScript client.</p>
+          <div class="tags"><span>FastAPI</span><span>TypeScript</span><span>Expo</span><span>Firebase</span></div>
         </article>
-        <article class="card">
-          <h3>Database</h3>
-          <p>Relational data querying and database fundamentals for backend development.</p>
-          <div class="tags"><span>SQL</span></div>
-        </article>
-        <article class="card">
-          <h3>Web Technologies</h3>
-          <p>Structured web markup and clean styling fundamentals.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span></div>
-        </article>
-      </div>
-    </section>
 
-    <section id="projects" class="section">
-      <div class="section-head">
-        <h2>Academic Project</h2>
-        <p>Verified academic work from my undergraduate coursework.</p>
-      </div>
-      <div class="grid-2">
-        <article class="card project-card">
-          <div class="project-meta">Academic Project</div>
+        <article class="card">
+          <div class="card-top">
+            <span class="mono-tag">C Programming</span>
+            <a href="https://github.com/ShivanshGour2809/DS-Programs" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <h3>DS-Programs</h3>
+          <p>Core C implementations practicing recursion (factorial), series calculations, number swapping, and foundational logic.</p>
+          <div class="tags"><span>C</span><span>Recursion</span><span>Problem Solving</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="mono-tag">Academic Concept</span>
+          </div>
           <h3>Study Video Recommendation System</h3>
-          <p>
-            An academic project focused on recommending relevant YouTube educational videos to
-            students based on their study-related problems.
-          </p>
-          <div class="tags"><span>Academic Project</span><span>Study Resource Discovery</span></div>
+          <p>Academic project designed to map student study problems and syllabus topics to relevant YouTube educational lectures.</p>
+          <div class="tags"><span>Academic Project</span><span>Topic Indexing</span></div>
         </article>
       </div>
     </section>
 
-    <section id="education" class="section">
+    <!-- FILTERABLE TECHNICAL STACK & COURSEWORK -->
+    <section id="skills" class="section">
       <div class="section-head">
-        <h2>Education &amp; Certifications</h2>
+        <div>
+          <span class="kicker">VERIFIED CAPABILITIES</span>
+          <h2>Technical Stack &amp; Coursework</h2>
+        </div>
+        <div class="filter-pills" role="group" aria-label="Filter skills by category">
+          <button class="pill-btn active" type="button" data-skill-filter="all">All</button>
+          <button class="pill-btn" type="button" data-skill-filter="languages">Languages</button>
+          <button class="pill-btn" type="button" data-skill-filter="backend">Backend &amp; AI</button>
+          <button class="pill-btn" type="button" data-skill-filter="frontend">Frontend &amp; Mobile</button>
+          <button class="pill-btn" type="button" data-skill-filter="coursework">Coursework</button>
+        </div>
       </div>
-      <div class="grid-2">
-        <article class="card">
+
+      <div id="skills-grid" class="skills-grid">
+        <div class="skill-card" data-category="languages">
+          <h4>Languages</h4>
+          <div class="tags">
+            <span>Java (Basics)</span><span>C Programming</span><span>Python</span><span>SQL</span>
+            <span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="backend">
+          <h4>Backend, Databases &amp; AI</h4>
+          <div class="tags">
+            <span>FastAPI</span><span>REST APIs</span><span>SQLite</span><span>Firebase Auth</span>
+            <span>Cloud Firestore</span><span>Pydantic</span><span>Gemini Flash API</span><span>Scikit-Learn (TF-IDF)</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="frontend">
+          <h4>Frontend, Mobile &amp; Tooling</h4>
+          <div class="tags">
+            <span>React Native</span><span>Expo</span><span>Expo Router</span><span>Leaflet Maps</span>
+            <span>i18next</span><span>Git</span><span>GitHub</span><span>Linux CLI</span><span>Vercel</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="coursework">
+          <h4>B.Tech CSE Coursework (IIST Indore)</h4>
+          <div class="tags">
+            <span>Database Management Systems (DBMS)</span><span>Theory of Computation</span>
+            <span>Cyber Security</span><span>Internet &amp; Web Technology</span><span>Linux Lab</span><span>Python Lab</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="certifications" class="section">
+      <div class="section-head">
+        <div>
+          <span class="kicker">CREDENTIALS</span>
+          <h2>Education &amp; 7 Verified Certifications</h2>
+        </div>
+      </div>
+
+      <div class="edu-banner card">
+        <div>
           <h3>Indore Institute of Science and Technology, Indore</h3>
-          <p class="muted">Bachelor of Technology (B.Tech), Computer Science Engineering · Expected 2028</p>
-          <p>3rd-year undergraduate student maintaining a <strong>7.92 CGPA</strong> in Indore, Madhya Pradesh.</p>
+          <p class="muted">Bachelor of Technology (B.Tech) in Computer Science Engineering · 2024 - 2028 (Expected)</p>
+        </div>
+        <div class="cgpa-badge">CGPA: 7.92 / 10.0</div>
+      </div>
+
+      <div class="cert-grid">
+        <article class="card cert-card">
+          <div class="cert-issuer">NPTEL · IIT Kharagpur · Apr 2026</div>
+          <h3>Programming in Java</h3>
+          <p>12-week course &amp; proctored exam. Achieved <strong>86% consolidated score (Elite Silver)</strong>.</p>
+          <span class="mono-id">ID: NPTEL26CS36S756400470</span>
         </article>
-        <article class="card">
-          <h3>Certifications</h3>
-          <ul class="clean-list">
-            <li><strong>NPTEL (IIT Kharagpur, Apr 2026):</strong> Programming in Java (Elite Silver, 86%)</li>
-            <li><strong>Cognitive Class / IBM Skills Network (Nov 2026):</strong> <a href="https://courses.cognitiveclass.ai/certificates/a1d80da8b5fd4953b186ebcaafc6afb6" target="_blank" rel="noopener">SQL and Relational Databases 101</a></li>
-            <li><strong>Cisco Networking Academy (via IIST):</strong> Python Essentials 2, Introduction to Modern AI, Introduction to Data Science, Introduction to Cybersecurity (Oct 2026); Networking Basics (Feb 2026)</li>
-          </ul>
+
+        <article class="card cert-card">
+          <div class="cert-issuer">Cognitive Class · IBM Skills Network · Nov 2026</div>
+          <h3>SQL and Relational Databases 101</h3>
+          <p>Course DB0101EN covering relational models, schemas, and SQL querying.</p>
+          <a class="verify-link" href="https://courses.cognitiveclass.ai/certificates/a1d80da8b5fd4953b186ebcaafc6afb6" target="_blank" rel="noopener">Verify Credential</a>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-issuer">Cisco Networking Academy · IIST · Oct 2026</div>
+          <h3>Python Essentials 2</h3>
+          <p>Intermediate Python covering OOP, modules, exceptions, and file I/O.</p>
+          <span class="mono-id">ID: fc0a4aa9-5a86-432b-8fa3-a353d52250f7</span>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-issuer">Cisco Networking Academy · IIST · Feb 2026</div>
+          <h3>Networking Basics</h3>
+          <p>Core networking concepts, IP addressing, protocols, and client-server communication.</p>
+          <span class="mono-id">ID: f21252b1-a60b-4f9f-a662-7e7ab008c50e</span>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-issuer">Cisco Networking Academy · IIST · Oct 2026</div>
+          <h3>Introduction to Modern AI</h3>
+          <p>Foundational machine learning concepts and modern AI applications.</p>
+          <span class="mono-id">ID: e9eeadf0-6c4c-47d8-882e-a50e51bbdfd3</span>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-issuer">Cisco Networking Academy · IIST · Oct 2026</div>
+          <h3>Introduction to Data Science</h3>
+          <p>Data collection, analysis workflows, and data-driven engineering fundamentals.</p>
+          <span class="mono-id">ID: 9a701deb-c595-4acc-b64b-b4d7c418ed5c</span>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-issuer">Cisco Networking Academy · IIST · Oct 2026</div>
+          <h3>Introduction to Cybersecurity</h3>
+          <p>Threat awareness, network security principles, and defensive practices.</p>
+          <span class="mono-id">ID: 603b76b8-e340-4553-a2bd-80e707d2b0fe</span>
         </article>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="section contact-box">
-      <h2>Let's Connect</h2>
-      <p>Seeking Java Developer Intern and Backend Developer Intern opportunities in Indore or Remote.</p>
+      <span class="kicker">GET IN TOUCH</span>
+      <h2>Open for Backend &amp; Software Internships</h2>
+      <p>Available for on-site/hybrid internships in Indore and remote engineering roles.</p>
       <div class="contact-links">
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshgour1999@gmail.com&su=Internship%20Opportunity%20%E2%80%94%20Shivansh%20Gour" target="_blank" rel="noopener">shivanshgour1999@gmail.com (Gmail)</a>
+        <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshgour1999@gmail.com&su=Internship%20Opportunity%20-%20Shivansh%20Gour" target="_blank" rel="noopener">Open in Gmail</a>
         <button id="copy-email-btn" class="copy-btn" type="button" data-email="shivanshgour1999@gmail.com">Copy Email</button>
-        <a href="mailto:shivanshgour1999@gmail.com">Mail App</a>
-        <span>·</span>
-        <a href="tel:+919098495584">9098495584</a>
-        <span>·</span>
-        <a href="https://github.com/ShivanshGour2809" target="_blank" rel="noopener">GitHub</a>
-        <span>·</span>
-        <a href="https://www.linkedin.com/in/shivansh-gour-18a016328/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn secondary" href="mailto:shivanshgour1999@gmail.com">Mail App</a>
+        <a class="btn secondary" href="tel:+919098495584">9098495584</a>
+        <a class="btn secondary" href="https://github.com/ShivanshGour2809" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/shivansh-gour-18a016328/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
-      <span>© <span id="year"></span> Shivansh Gour · Indore, Madhya Pradesh</span>
+      <span>&copy; <span id="year"></span> Shivansh Gour · Indore, Madhya Pradesh</span>
     </div>
   </footer>
 
