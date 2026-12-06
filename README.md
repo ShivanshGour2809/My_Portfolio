@@ -1,6 +1,6 @@
 # Shivansh Gour — Developer Portfolio
 
-Live at: https://shivanshgour2809.github.io/My_Portfolio/
+Live at: https://shivansh.communityhero.site/
 
 - **Role Target:** Java Developer Intern / Backend Developer Intern
 - **Education:** B.Tech CSE (3rd Year, Expected 2028) — Indore Institute of Science and Technology, Indore (CGPA: 7.92)
